@@ -55,13 +55,17 @@ print(multiply(3, 4))   # 12
 print(divide(5, 2))     # 2.5
 ```
 
+## 异常行为
+
+- `divide(a, 0)` 会抛出 `ZeroDivisionError`，调用方应检查除数或捕获该异常。
+
 ## 测试
 
 ```bash
 python -m pytest -v
 ```
 
-测试覆盖加、减、乘、除和非整除除法；提交 Pull Request 前请确保全部测试通过。
+测试覆盖加、减、乘、除、非整除除法和除零异常；提交 Pull Request 前请确保全部测试通过。
 
 ## 许可证
 
